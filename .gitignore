@@ -1,0 +1,28 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Raw and processed datasets
+data/raw/*.csv
+data/processed/*.csv
+
+# Temporary files
+*.log
+.DS_Store
